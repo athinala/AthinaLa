@@ -5,7 +5,6 @@ Web & graphic designer, lifelong learner, maker, and creative mind.
 ## 📌 Current Focus
 I'm expanding my skills beyond design into **coding and AI**:
 - Learning GitHub as my version control and collaboration hub
-- Studying **Python** fundamentals
 - Exploring **AI tools and frameworks** for creative and practical projects
 
 ## ✨ What I do
@@ -14,7 +13,5 @@ I'm expanding my skills beyond design into **coding and AI**:
 - ♿ **Accessibility**: WCAG compliance, inclusive design, plain language
 - 🤖 **Creative Tech**: Exploring AI in music, visuals, and interactive media
 
-## 🌍 Find me online
-- [LinkedIn](https://www.linkedin.com/in/athinalavoie/)
 
 
