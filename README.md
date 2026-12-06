@@ -3,8 +3,6 @@
 Web & graphic designer, lifelong learner, maker, and creative mind. 
 
 ## 📌 Current Focus
-I'm expanding my skills beyond design into **coding and AI**:
-- Learning GitHub as my version control and collaboration hub
 - Exploring **AI tools and frameworks** for creative and practical projects
 
 ## ✨ What I do
