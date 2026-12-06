@@ -3,7 +3,7 @@
 Web & graphic designer, lifelong learner, maker, and creative mind. 
 
 ## 📌 Current Focus
-- Exploring **AI tools and frameworks** for creative and practical projects
+- Exploring **AI tools** for creative and practical projects
 
 ## ✨ What I do
 - 🎨 **Design & Art**: Digital collages, multimedia, and visual storytelling
